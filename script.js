@@ -30,8 +30,8 @@ window.addEventListener("load", function () {
             anime({
                 targets: 'img',
                 opacity: [1, 0],
-                width: $('.thanos').width() * 1.5,
-                height: $('.thanos').height() * 1.5,
+                rotate: '3turn',
+                scale: [1, 0],
                 delay: 500, 
                 duration: 15000,
             })
